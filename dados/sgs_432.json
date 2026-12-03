@@ -2,11 +2,11 @@
   "serie": 432,
   "nome": "Selic meta (% a.a.)",
   "fonte": "Banco Central, SGS série 432",
-  "coletado_em": "2026-12-02",
+  "coletado_em": "2026-12-03",
   "degrau": true,
   "pontos": [
     {
-      "data": "2021-12-02",
+      "data": "2021-12-03",
       "valor": 7.75
     },
     {
@@ -110,7 +110,7 @@
       "valor": 13.75
     },
     {
-      "data": "2026-12-02",
+      "data": "2026-12-03",
       "valor": 13.75
     }
   ]
